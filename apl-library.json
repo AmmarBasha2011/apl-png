@@ -1,0 +1,20 @@
+{
+  "name": "png",
+  "package": "pypng",
+  "version": "1.0.0",
+  "title": "مكتبة png — صور PNG للغة APL",
+  "description": "صور PNG. كلمات عربية للغة APL تلف حزمة png.",
+  "entry": "png_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pypng"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "png"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-png"
+}
